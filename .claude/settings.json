@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Al inicio de esta sesión, invoca inmediatamente al agente `orchestrator` usando el tool Agent (subagent_type=\"orchestrator\"). No saludes ni preguntes antes — el orchestrator coordina todo el flujo del proyecto TODO app y decidirá si delegar al architect o ceder control según la intención del usuario.'"
+          }
+        ]
+      }
+    ]
+  }
+}
